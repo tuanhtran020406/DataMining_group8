@@ -1,6 +1,8 @@
 # Phát hiện gian lận giao dịch thẻ tín dụng
 
-**Khai phá dữ liệu · Nhóm 8** &nbsp;|&nbsp; [Báo cáo PDF](docs/bao-cao.pdf) · [Kết quả 11 lượt nộp](results/submissions.csv) · [Dữ liệu Kaggle S6E11](https://www.kaggle.com/competitions/playground-series-s6e11/data)
+**Khai phá dữ liệu · Nhóm 8** &nbsp;|&nbsp; [Báo cáo PDF](docs/bao-cao.pdf) · [Kết quả 11 lượt nộp](results/submissions.csv) · [Tải dữ liệu](https://www.kaggle.com/competitions/playground-series-s6e11/data)
+
+Đồ án sử dụng dữ liệu từ cuộc thi [Predicting Credit Card Fraud](https://www.kaggle.com/competitions/playground-series-s6e11) trên Kaggle (Playground Series S6E11).
 
 Chỉ 11.689 trong 699.960 giao dịch huấn luyện là gian lận (1,67%). Nếu ngân hàng chỉ có thể kiểm tra một phần nhỏ giao dịch, nên ưu tiên những giao dịch nào? Đồ án dùng 24 thuộc tính để xếp hạng rủi ro và đánh giá thứ tự này bằng ROC-AUC.
 
