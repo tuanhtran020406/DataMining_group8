@@ -1,0 +1,46 @@
+# Local environments and generated files
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.coverage
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Credentials
+.env*
+!.env.example
+.kaggle/
+kaggle.json
+*.pem
+*.key
+
+# Competition data, predictions and checkpoints
+/data/
+/oof/
+/submissions/
+/outputs/
+/catboost_info/
+*.parquet
+*.npy
+*.npz
+*.pkl
+*.pt
+*.pth
+*.safetensors
+*.zip
+
+# Local research materials and original Kaggle packaging
+/.github/modernize/
+/notebooks_ref*/
+/cloud_kernels*/
+/eda/leaderboard*/
+/eda/leaderboard_top100.csv
+/eda/final_private_lb/
+/eda/*.md
+/eda/test_deep_eda_deliverables.py
+/src/MASTER_ARCHITECTURE_BLUEPRINT.md

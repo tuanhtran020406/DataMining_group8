@@ -1,0 +1,12 @@
+# Local experiments and tests (Python 3.12)
+numpy==2.5.5
+pandas==3.1.2
+polars==2.2.0
+pyarrow>=16
+scipy==1.18.1
+scikit-learn==1.10.0
+lightgbm==4.7.0
+xgboost==3.5.0
+psutil==7.2.2
+tokenizers==1.0.1
+pytest==9.2.0
